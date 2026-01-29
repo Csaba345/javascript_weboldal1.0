@@ -1,0 +1,62 @@
+main{
+    background-color: lightgray;
+    display: grid;
+}
+
+
+header{
+    padding: 5px;
+    background-color: green;
+    position: fixed;
+    width: 100%;
+}
+
+header h1{
+    text-align: center;
+    color: white;
+}
+
+nav ul{
+    display: flex;
+    padding: 0px;
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li{
+    padding-top: 7%;
+    position: relative;
+    color: white;
+}
+nav ul li a{
+    padding: 15px 20px;
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li ul{
+    display: none;
+    top: 100%;
+}
+
+.kosar {
+    position: absolute;
+    top: 80px;
+    right: 0px;
+    padding: 5px 10px;
+    font-size: 20px;
+}
+.szam{
+    position: absolute;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    right: 10px;
+    top: 20px;
+}
+
+
+
+.stars-stars-empty{
+    color: gray;
+}
